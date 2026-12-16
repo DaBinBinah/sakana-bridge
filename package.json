@@ -1,0 +1,62 @@
+{
+  "name": "sakana-bridge",
+  "version": "0.1.0",
+  "description": "把 Sakana AI（chat.sakana.ai，含 Fugu Max / Namazu）直接接进 Magpie，零浏览器依赖，支持 OpenAI 流式/非流式、思考模式、Tool Calling 桥接与独立本地代理 | Use Sakana AI (chat.sakana.ai: Fugu Max & Namazu) directly in Magpie—no browser automation needed, with streaming, reasoning, tool-call bridging, and a standalone local OpenAI proxy.",
+  "type": "module",
+  "main": "./index.mjs",
+  "bin": {
+    "sakana-bridge-api": "bin/sakana-bridge-api.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "sakana",
+    "sakana-ai",
+    "sakana-bridge",
+    "fugu-max",
+    "namazu",
+    "opencode",
+    "opencode-plugin",
+    "plugin",
+    "magpie",
+    "magpie-plugin",
+    "provider",
+    "openai",
+    "proxy"
+  ],
+  "author": {
+    "name": "binbin ye",
+    "url": "https://x.com/yedabinbinah"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DaBinBinah/sakana-bridge.git"
+  },
+  "homepage": "https://github.com/DaBinBinah/sakana-bridge#readme",
+  "bugs": {
+    "url": "https://github.com/DaBinBinah/sakana-bridge/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "api": "node bin/sakana-bridge-api.mjs",
+    "login": "node bin/sakana-bridge-api.mjs --login",
+    "test": "node --test test/*.test.mjs"
+  },
+  "magpie": {
+    "name": "Sakana Bridge",
+    "maxConcurrency": 4,
+    "summary": {
+      "zh": "非官方，走 Sakana AI（chat.sakana.ai）私有网页接口，账号风险自负：仅需 sakana-chat Cookie，零浏览器依赖，支持 Fugu Max / Namazu 256K 上下文、流式 NDJSON 转 SSE、思考模式、<tool_call> 工具调用桥接与独立 OpenAI 本地代理。",
+      "en": "Unofficial, through Sakana AI's (chat.sakana.ai) private web endpoints — your account is at your own risk: cookie-only auth with zero browser automation, supporting Fugu Max & Namazu (256K context), NDJSON-to-SSE streaming, reasoning, <tool_call> tool bridging, and a standalone OpenAI-compatible local proxy."
+    },
+    "icon": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Cpath d='M12 32c8-12 22-14 34-6 3 2 5 4 6 6-1 2-3 4-6 6-12 8-26 6-34-6z' fill='%23ef4444'/%3E%3Cpath d='M14 32l-7-9v18z' fill='%23f97316'/%3E%3Ccircle cx='42' cy='29' r='2.6' fill='%23f8fafc'/%3E%3Ccircle cx='42.8' cy='29' r='1.1' fill='%230f172a'/%3E%3C/svg%3E"
+  }
+}
