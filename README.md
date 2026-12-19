@@ -1,5 +1,11 @@
 # sakana-bridge
 
+<p align="center">
+  <a href="https://x.com/yedabinbinah"><img src="https://img.shields.io/badge/Follow-%40yedabinbinah-000000?style=for-the-badge&logo=x&logoColor=white" alt="Follow @yedabinbinah on X"></a>
+  <a href="https://github.com/DaBinBinah"><img src="https://img.shields.io/badge/GitHub-DaBinBinah-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub DaBinBinah"></a>
+</p>
+<p align="center">👋 作者 <b>DaBin</b>，欢迎在 X（推特）关注我，第一时间获取插件更新，也欢迎交流和反馈！</p>
+
 > **非官方 / Unofficial**：本插件通过 Sakana AI（[chat.sakana.ai](https://chat.sakana.ai/)）私有网页接口通信，与 Sakana AI 官方无关，使用本项目带来的账号限制或封禁风险由用户自行承担。  
 > Unofficial provider plugin using Sakana AI's (`chat.sakana.ai`) private web endpoints. Your account is at your own risk.
 
